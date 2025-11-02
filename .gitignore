@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/thumbnails/*
+!backend/thumbnails/.gitkeep
+.DS_Store
+*.log
+npm-debug.log*
+.next/
+out/
+build/
+dist/
+.cache/
